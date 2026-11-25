@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="560" viewBox="0 0 1180 560" role="img" aria-label="Depths architecture diagram">
+  <rect width="1180" height="560" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6F6F75"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill: #FFFFFF; stroke: #0A0A0B; stroke-width: 1.2; }
+    .soft { fill: #F6F6F7; stroke: #A5A5AA; stroke-width: 1; }
+    .dashed { fill: #FFFFFF; stroke: #A5A5AA; stroke-width: 1; stroke-dasharray: 5 4; }
+    .h { font-family: Georgia, 'Times New Roman', serif; font-size: 19px; fill: #0A0A0B; }
+    .t { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; font-size: 13.5px; fill: #3C3C40; }
+    .s { font-family: -apple-system, 'Helvetica Neue', Arial, sans-serif; font-size: 12px; fill: #6F6F75; }
+    .line { stroke: #6F6F75; stroke-width: 1.2; }
+  </style>
+
+  <text x="40" y="42" class="h" font-size="24">Depths — architecture</text>
+  <text x="40" y="66" class="s">Solid lines are live today. Dashed lines are written but not yet connected (Alpha 0.3).</text>
+
+  <!-- Client -->
+  <rect x="40" y="90" width="700" height="300" class="soft"/>
+  <text x="60" y="118" class="h">Expo / React Native client (iOS, Android, web)</text>
+
+  <rect x="60" y="136" width="320" height="104" class="box"/>
+  <text x="76" y="162" class="h">Screens — app/</text>
+  <text x="76" y="186" class="t">Expo Router: Home, Paths, Map, You,</text>
+  <text x="76" y="205" class="t">Path reader, Carry, Unplaced, auth</text>
+
+  <rect x="400" y="136" width="320" height="104" class="box"/>
+  <text x="416" y="162" class="h">Mirror — lib/mapAssist.ts</text>
+  <text x="416" y="186" class="t">Local word scoring. Suggests placements</text>
+  <text x="416" y="205" class="t">and names, with a stated reason.</text>
+  <text x="416" y="224" class="t">Never writes to the Map.</text>
+
+  <rect x="60" y="258" width="320" height="104" class="box"/>
+  <text x="76" y="284" class="h">DepthContext</text>
+  <text x="76" y="308" class="t">Paths, comments, follows, the Map.</text>
+  <text x="76" y="327" class="t">Enforces 7 per level, 3 connections.</text>
+
+  <rect x="400" y="258" width="320" height="104" class="box"/>
+  <text x="416" y="284" class="h">AuthContext</text>
+  <text x="416" y="308" class="t">Session and profile. Route protection</text>
+  <text x="416" y="327" class="t">in app/_layout.tsx.</text>
+
+  <!-- Local storage -->
+  <rect x="60" y="424" width="320" height="96" class="box"/>
+  <text x="76" y="450" class="h">AsyncStorage (on device)</text>
+  <text x="76" y="474" class="t">All content today: depth.*.v09 keys.</text>
+  <text x="76" y="493" class="t">Plus the auth session on native.</text>
+
+  <!-- Supabase -->
+  <rect x="790" y="90" width="350" height="300" class="soft"/>
+  <text x="810" y="118" class="h">Supabase</text>
+
+  <rect x="810" y="136" width="310" height="80" class="box"/>
+  <text x="826" y="162" class="h">Auth</text>
+  <text x="826" y="186" class="t">Email + password. Live in Alpha 0.2.</text>
+
+  <rect x="810" y="232" width="310" height="140" class="box"/>
+  <text x="826" y="258" class="h">Postgres (10 tables, RLS on)</text>
+  <text x="826" y="282" class="t">profiles · paths · path_blocks · comments</text>
+  <text x="826" y="301" class="t">follows · map_nodes · map_edges · map_items</text>
+  <text x="826" y="320" class="t">mirror_suggestions · mirror_feedback</text>
+  <text x="826" y="346" class="t">Profile trigger on sign-up. Map tables</text>
+  <text x="826" y="365" class="t">are owner-only by policy.</text>
+
+  <rect x="790" y="424" width="350" height="96" class="dashed"/>
+  <text x="806" y="450" class="h">lib/depthDb.ts</text>
+  <text x="806" y="474" class="t">Remote reads and writes for Paths,</text>
+  <text x="806" y="493" class="t">comments, and the Map. Not yet called.</text>
+
+  <!-- Arrows -->
+  <line x1="220" y1="362" x2="220" y2="420" class="line" marker-end="url(#arrow)"/>
+  <line x1="560" y1="362" x2="700" y2="420" class="line" marker-end="url(#arrow)"/>
+  <text x="586" y="404" class="s">session</text>
+  <line x1="740" y1="176" x2="806" y2="176" class="line" marker-end="url(#arrow)"/>
+  <text x="748" y="166" class="s">sign-in</text>
+  <line x1="965" y1="390" x2="965" y2="420" class="line" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <line x1="806" y1="472" x2="744" y2="330" class="line" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+  <text x="700" y="452" class="s">Alpha 0.3</text>
+</svg>

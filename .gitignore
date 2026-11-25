@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Expo / Metro build output
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
+
+# Environment — never commit real values; .env.example is the template
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Local Supabase state
+supabase/.branches/
+supabase/.temp/
+
+# Test and coverage output (when a suite exists)
+coverage/

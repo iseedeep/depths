@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Depth",
+    "slug": "depth",
+    "version": "0.2.0",
+    "orientation": "portrait",
+    "scheme": "depth",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Depth uses your photos only when you choose to add an image to a Path."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.depth.think"
+    },
+    "android": {
+      "package": "com.depth.think"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Depths — a reflective knowledge-mapping environment">
+  <rect width="1280" height="320" fill="#FFFFFF"/>
+  <!-- Map motif: a centre, a few points, fine connections. -->
+  <g stroke="#ECECEF" stroke-width="1.5">
+    <line x1="985" y1="160" x2="895" y2="88"/>
+    <line x1="985" y1="160" x2="1085" y2="82"/>
+    <line x1="985" y1="160" x2="890" y2="228"/>
+    <line x1="985" y1="160" x2="1090" y2="232"/>
+    <line x1="895" y1="88" x2="1085" y2="82"/>
+  </g>
+  <g>
+    <circle cx="895" cy="88" r="7" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1.5"/>
+    <circle cx="1085" cy="82" r="7" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1.5"/>
+    <circle cx="890" cy="228" r="7" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1.5"/>
+    <circle cx="1090" cy="232" r="7" fill="#FFFFFF" stroke="#0A0A0B" stroke-width="1.5"/>
+    <circle cx="985" cy="160" r="17" fill="#0A0A0B"/>
+    <text x="985" y="167" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#FFFFFF">I</text>
+  </g>
+  <!-- Wordmark -->
+  <text x="90" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="86" fill="#0A0A0B">Depths</text>
+  <text x="94" y="212" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" letter-spacing="0.4" fill="#6F6F75">A reflective knowledge-mapping environment</text>
+  <line x1="94" y1="238" x2="430" y2="238" stroke="#ECECEF" stroke-width="1.5"/>
+</svg>
