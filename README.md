@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="Depths" width="720">
+  <img src="docs/assets/wordmark.png" alt="Depth" width="340">
 </p>
 
 # Depths
