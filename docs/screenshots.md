@@ -39,6 +39,18 @@ cp .env.example .env   # add a real project's URL and publishable key for auth
 npx expo start
 ```
 
+## Capture attempt, 2026-11-26
+
+A morning attempt to capture these from this machine got the web export
+rebuilt and served locally (`npx expo export --platform web`, export kept
+at `dist-web/`, serves HTTP 200) but could not take the screenshots:
+the available browser refuses `localhost`/`127.0.0.1` addresses, and a
+localtunnel never assigned a public URL. Two screens (launch, auth) are
+reachable without a backend; screens 2–7 need a signed-in session, so they
+need the live Supabase project and a throwaway account regardless. The
+fastest path is capturing all seven in one session on a real phone or
+simulator with the throwaway account, following the steps below.
+
 Open the app on a phone or simulator, sign up with a throwaway address,
 carry two or three blocks from a sample Path into the Map, place them, add
 one connection, leave one item Unplaced — then capture the seven screens

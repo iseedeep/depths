@@ -4,6 +4,7 @@ node_modules/
 # Expo / Metro build output
 .expo/
 dist/
+dist-web/
 web-build/
 *.tsbuildinfo
 
